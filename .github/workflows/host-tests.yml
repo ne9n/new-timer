@@ -16,10 +16,10 @@ jobs:
       - name: Compile Host Tests
         run: >-
           g++ -std=c++11 -Wall -Wextra
-          -I cheesehead_timer/tests/fakes
+          -I tests/fakes
           -I cheesehead_timer
           cheesehead_timer/state_machine.cpp
-          cheesehead_timer/tests/state_machine_test.cpp
+          tests/state_machine_test.cpp
           -o state-machine-tests
 
       - name: Run Host Tests
@@ -28,10 +28,10 @@ jobs:
       - name: Compile Gyro Tests
         run: >-
           g++ -std=c++11 -Wall -Wextra
-          -I cheesehead_timer/tests/fakes
+          -I tests/fakes
           -I cheesehead_timer
           cheesehead_timer/gyro.cpp
-          cheesehead_timer/tests/gyro_test.cpp
+          tests/gyro_test.cpp
           -o gyro-tests
 
       - name: Run Gyro Tests

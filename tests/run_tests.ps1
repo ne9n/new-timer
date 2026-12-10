@@ -6,7 +6,7 @@ if (-not $compiler) {
 }
 
 $testDirectory = Split-Path -Parent $MyInvocation.MyCommand.Path
-$sketchDirectory = Split-Path -Parent $testDirectory
+$sketchDirectory = Join-Path (Split-Path -Parent $testDirectory) "cheesehead_timer"
 $stateMachineOutputPath = Join-Path $env:TEMP "new-timer-state-machine-tests-$PID.exe"
 $gyroOutputPath = Join-Path $env:TEMP "new-timer-gyro-tests-$PID.exe"
 $fakeDirectory = Join-Path $testDirectory "fakes"
