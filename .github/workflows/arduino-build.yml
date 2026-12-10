@@ -60,7 +60,7 @@ jobs:
           # This tells the compiler where to place the final binary outputs
           cli-compile-flags: |
             - --output-dir
-            - ./build-output
+            - ${{ github.workspace }}/build-output
 
       # Upload the unique binary from this matrix run as a separate GitHub Artifact
       - name: Save Compiled Binary
