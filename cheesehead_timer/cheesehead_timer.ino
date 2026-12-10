@@ -49,6 +49,7 @@ void setup()
 {
   Serial.begin(19200);
   getDips();
+  
   Serial.print(F(" init start "));
   // Initialize EEPROM (required on ESP32 before EEPROM.get/put)
 #if defined(ESP32)
