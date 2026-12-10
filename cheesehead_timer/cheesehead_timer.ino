@@ -6,7 +6,6 @@
 #include <Servo.h>
 #endif
 
-
 #include "gyro.h"
 #include "term.h"
 #include "led.h"
