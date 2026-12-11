@@ -16,6 +16,8 @@ do not require a board or PlatformIO. On Windows, run
 after installing `g++`. The tests also run in the `Host Tests` GitHub Actions
 workflow; Nano firmware compilation remains covered by the Arduino build
 workflow.
+See the [unit test coverage report](../tests/COVERAGE.md) for measured coverage,
+test scope and reproduction instructions.
 
 ```mermaid
 graph TD
